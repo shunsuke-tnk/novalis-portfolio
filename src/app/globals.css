@@ -1,10 +1,20 @@
 @import "tailwindcss";
 
+@theme {
+  --color-red-500: #e63400;
+  /* Lighter shade */
+  --color-red-600: #cc2e00;
+  /* Main Brand Color */
+  --color-red-700: #a32500;
+  /* Darker shade */
+}
+
 :root {
   /* Swiss Style Color Palette */
   --foreground-rgb: 0, 0, 0;
   --background-rgb: 255, 255, 255;
-  --accent-rgb: 220, 38, 38; /* Red-600 */
+  --accent-rgb: 204, 46, 0;
+  /* #cc2e00 */
 
   /* Grid System config */
   --grid-cols: 12;
@@ -20,7 +30,8 @@ body {
   background: rgb(var(--background-rgb));
   font-family: 'Inter', 'Helvetica Neue', 'Helvetica', 'Arial', sans-serif;
   overflow-x: hidden;
-  letter-spacing: -0.02em; /* Tight tracking */
+  letter-spacing: -0.02em;
+  /* Tight tracking */
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
@@ -50,11 +61,9 @@ html {
   /* Grid Lines */
   .bg-grid-pattern {
     background-size: calc(100% / 12) 100%;
-    background-image: linear-gradient(
-      to right,
-      rgba(0, 0, 0, 0.05) 1px,
-      transparent 1px
-    );
+    background-image: linear-gradient(to right,
+        rgba(0, 0, 0, 0.05) 1px,
+        transparent 1px);
   }
 
   .border-swiss {
@@ -66,6 +75,7 @@ html {
   .no-scrollbar::-webkit-scrollbar {
     display: none;
   }
+
   .no-scrollbar {
     -ms-overflow-style: none;
     scrollbar-width: none;
@@ -77,6 +87,7 @@ html {
   0% {
     transform: translateX(0);
   }
+
   100% {
     transform: translateX(-33.333%);
   }
@@ -86,6 +97,7 @@ html {
   0% {
     transform: rotate(0deg);
   }
+
   100% {
     transform: rotate(360deg);
   }
